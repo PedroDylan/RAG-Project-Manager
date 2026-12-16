@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: gestor-de-projetos-com-retrieval-augmented-generation
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_NAME}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+application:
+  security:
+    jwt:
+      secret-key: "${JWT_SECRET_KEY}"
+      expiration: ${JWT_EXPIRATION}
+
+# Preserva schemas usados pelas respostas reutilizáveis de components.responses.
+springdoc:
+  remove-broken-reference-definitions: false
+
+
+rag:
+  enabled: ${RAG_ENABLED:false}
+  api-key: ${GEMINI_API_KEY:}
+  # Se o modelo não existir para a chave, o gateway escolhe um equivalente disponível (auto-select-models).
+  chat-model: ${GEMINI_CHAT_MODEL:gemini-2.5-flash}
+  embedding-model: ${GEMINI_EMBEDDING_MODEL:gemini-embedding-001}
+  auto-select-models: ${GEMINI_AUTO_SELECT_MODELS:true}
+  timeout-seconds: ${GEMINI_TIMEOUT_SECONDS:60}
+  max-output-tokens: ${GEMINI_MAX_OUTPUT_TOKENS:8192}
+  # Os modelos 2.5 gastam tokens "pensando"; 0 desliga isso e evita respostas cortadas. Vazio = padrão do modelo.
+  thinking-budget: ${GEMINI_THINKING_BUDGET:}
+  top-k: ${RAG_TOP_K:8}
+  minimum-similarity: ${RAG_MIN_SIMILARITY:0.25}
+  auto-sync: ${RAG_AUTO_SYNC:true}
+  sync-interval-ms: ${RAG_SYNC_INTERVAL_MS:600000}

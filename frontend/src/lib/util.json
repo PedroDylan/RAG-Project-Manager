@@ -1,0 +1,748 @@
+{
+  "brand": {
+    "name": "Gestor de Projetos"
+  },
+  "pages": {
+    "login": "Entrar",
+    "register": "Criar conta",
+    "dashboard": "Início",
+    "projects": "Projetos",
+    "board": "Quadro do projeto",
+    "knowledge": "Base de conhecimento"
+  },
+  "navigation": {
+    "skipToContent": "Pular para o conteúdo",
+    "logout": "Sair",
+    "dashboard": "Início",
+    "projects": "Projetos",
+    "main": "Navegação principal",
+    "knowledge": "Base de conhecimento"
+  },
+  "auth": {
+    "login": {
+      "marketing": {
+        "eyebrow": "Gestão que acompanha seu ritmo",
+        "headline": "Organize o trabalho. Conecte o time.",
+        "description": "Uma base simples para transformar planos em entregas consistentes.",
+        "platform": "Plataforma de gestão de projetos"
+      },
+      "welcome": {
+        "title": "Bem-vindo de volta",
+        "description": "Entre para continuar no seu espaço de trabalho."
+      },
+      "mockMode": {
+        "title": "Modo mock de desenvolvimento",
+        "credentialsPrefix": "Use",
+        "credentialsJoiner": "e",
+        "description": "Nenhum backend será consultado."
+      },
+      "fields": {
+        "email": {
+          "label": "E-mail",
+          "placeholder": "voce@empresa.com"
+        },
+        "password": {
+          "label": "Senha",
+          "placeholder": "Digite sua senha",
+          "show": "Exibir senha",
+          "hide": "Ocultar senha"
+        }
+      },
+      "actions": {
+        "submit": "Entrar",
+        "submitting": "Entrando..."
+      },
+      "footer": "O acesso é protegido e validado pelo servidor da aplicação.",
+      "errors": {
+        "invalidCredentials": "E-mail ou senha inválidos.",
+        "serverUnavailable": "Não foi possível conectar ao servidor.",
+        "generic": "Não foi possível entrar agora. Tente novamente.",
+        "emailRequired": "Informe seu e-mail.",
+        "emailInvalid": "Informe um e-mail válido.",
+        "passwordRequired": "Informe sua senha."
+      },
+      "switch": {
+        "prompt": "Ainda não tem conta?",
+        "action": "Criar conta"
+      }
+    },
+    "register": {
+      "title": "Crie sua conta",
+      "description": "Cadastre-se para começar a organizar seus projetos.",
+      "fields": {
+        "username": {
+          "label": "Nome de usuário",
+          "placeholder": "seu.nome"
+        },
+        "email": {
+          "label": "E-mail",
+          "placeholder": "voce@empresa.com"
+        },
+        "password": {
+          "label": "Senha",
+          "placeholder": "Mínimo de 6 caracteres",
+          "show": "Exibir senha",
+          "hide": "Ocultar senha"
+        }
+      },
+      "actions": {
+        "submit": "Criar conta",
+        "submitting": "Criando conta..."
+      },
+      "switch": {
+        "prompt": "Já tem uma conta?",
+        "action": "Entrar"
+      },
+      "errors": {
+        "usernameRequired": "Informe um nome de usuário.",
+        "usernameLength": "O nome de usuário deve ter entre 3 e 50 caracteres.",
+        "emailRequired": "Informe seu e-mail.",
+        "emailInvalid": "Informe um e-mail válido.",
+        "passwordRequired": "Informe uma senha.",
+        "passwordLength": "A senha deve ter pelo menos 6 caracteres.",
+        "conflict": "Não foi possível criar a conta. Verifique se o e-mail já está cadastrado.",
+        "serverUnavailable": "Não foi possível conectar ao servidor.",
+        "generic": "Não foi possível criar a conta agora. Tente novamente."
+      }
+    }
+  },
+  "dashboard": {
+    "eyebrow": "Seu espaço de trabalho",
+    "greeting": "Olá, {name}.",
+    "fallbackName": "pessoa",
+    "description": "Tudo pronto para organizar as próximas entregas.",
+    "actions": {
+      "newProject": "Novo projeto"
+    },
+    "projects": {
+      "title": "Projetos",
+      "description": "Seus projetos ativos mais recentes.",
+      "emptyTitle": "Nenhum projeto criado ainda",
+      "emptyDescription": "Crie seu primeiro projeto para começar a planejar.",
+      "loading": "Carregando projetos...",
+      "retry": "Tentar novamente",
+      "loadError": "Não foi possível carregar seus projetos.",
+      "tasksCount": "{count} tarefa(s)",
+      "membersCount": "{count} membro(s)",
+      "viewAll": "Ver todos os projetos"
+    },
+    "evolution": {
+      "title": "Pronto para evoluir?",
+      "description": "Esta base está preparada para receber quadros, tarefas e novos módulos."
+    }
+  },
+  "access": {
+    "unauthorized": {
+      "title": "Acesso não autorizado",
+      "description": "Você não possui permissão para acessar este recurso.",
+      "back": "Voltar para o início"
+    },
+    "crash": {
+      "title": "Algo deu errado nesta tela",
+      "description": "Ocorreu um erro inesperado. Recarregue a página ou volte para o início; seus dados salvos não foram afetados.",
+      "reload": "Recarregar página",
+      "back": "Voltar para o início"
+    },
+    "loadingPage": "Carregando página..."
+  },
+  "errors": {
+    "network": "Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente.",
+    "badRequest": "Os dados enviados são inválidos. Revise o formulário.",
+    "unauthorized": "Sua sessão expirou. Entre novamente.",
+    "forbidden": "Você não tem permissão para realizar esta operação.",
+    "notFound": "O recurso solicitado não foi encontrado.",
+    "conflict": "A operação não pôde ser concluída por um conflito com o estado atual.",
+    "server": "O servidor encontrou um erro. Tente novamente em instantes."
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "retry": "Tentar novamente",
+    "tags": {
+      "hint": "Pressione Enter ou vírgula para adicionar.",
+      "remove": "Remover {tag}",
+      "duplicate": "Este item já foi adicionado.",
+      "tooLong": "Cada item deve ter no máximo {max} caracteres.",
+      "tooMany": "Adicione no máximo {max} itens."
+    }
+  },
+  "projects": {
+    "page": {
+      "eyebrow": "Organização das equipes",
+      "title": "Projetos",
+      "description": "Projetos aos quais você tem acesso.",
+      "newProject": "Novo projeto"
+    },
+    "tabs": {
+      "label": "Filtrar projetos",
+      "active": "Ativos",
+      "archived": "Arquivados"
+    },
+    "list": {
+      "loading": "Carregando projetos...",
+      "loadError": "Não foi possível carregar os projetos.",
+      "emptyActiveTitle": "Nenhum projeto ativo",
+      "emptyActiveDescription": "Crie um projeto para começar a organizar o trabalho da equipe.",
+      "emptyArchivedTitle": "Nenhum projeto arquivado",
+      "emptyArchivedDescription": "Projetos arquivados aparecerão aqui."
+    },
+    "card": {
+      "noDescription": "Sem descrição.",
+      "team": "Equipe",
+      "noTeam": "Sem integrantes.",
+      "tasks": "{count} tarefa(s)",
+      "createdAt": "Criado em {date}",
+      "archivedBadge": "Arquivado",
+      "roleManager": "Gerente",
+      "roleMember": "Membro",
+      "creator": "criador",
+      "actions": "Ações do projeto {name}",
+      "edit": "Editar",
+      "archive": "Arquivar",
+      "unarchive": "Desarquivar",
+      "openBoard": "Abrir quadro"
+    },
+    "form": {
+      "createTitle": "Novo projeto",
+      "editTitle": "Editar projeto",
+      "name": "Nome",
+      "namePlaceholder": "Ex.: Sistema de recomendação",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Objetivo, escopo e contexto do projeto",
+      "team": "Equipe",
+      "teamHint": "Selecione os integrantes. O criador do projeto sempre faz parte da equipe.",
+      "teamSearch": "Buscar por nome ou e-mail",
+      "teamLoading": "Carregando usuários...",
+      "teamError": "Não foi possível carregar os usuários.",
+      "teamForbidden": "Você será o gerente e o primeiro integrante deste projeto. Depois de criá-lo, abra Editar para montar a equipe: a lista de usuários é liberada a gerentes de projeto e administradores.",
+      "teamForbiddenEdit": "A lista de usuários é liberada a gerentes de projeto e administradores. A equipe atual será mantida.",
+      "manager": "gerente",
+      "managerLabel": "Gerente do projeto",
+      "managerHint": "Para transferir a gerência, escolha outro integrante da equipe. A gerência vale apenas para este projeto.",
+      "teamEmpty": "Nenhum usuário encontrado.",
+      "teamSelected": "{count} selecionado(s)",
+      "you": "você",
+      "creator": "criador",
+      "create": "Criar projeto",
+      "save": "Salvar alterações",
+      "saving": "Salvando...",
+      "nameRequired": "Informe o nome do projeto.",
+      "nameTooLong": "O nome deve ter no máximo 255 caracteres.",
+      "saveError": "Não foi possível salvar o projeto."
+    },
+    "archive": {
+      "title": "Arquivar projeto?",
+      "description": "O projeto \"{name}\" sairá da lista de ativos e não poderá ser editado até ser desarquivado. As tarefas são mantidas.",
+      "confirm": "Arquivar",
+      "confirming": "Arquivando...",
+      "error": "Não foi possível arquivar o projeto."
+    },
+    "unarchive": {
+      "error": "Não foi possível desarquivar o projeto."
+    },
+    "feedback": {
+      "created": "Projeto \"{name}\" criado.",
+      "updated": "Projeto \"{name}\" atualizado.",
+      "archived": "Projeto \"{name}\" arquivado.",
+      "unarchived": "Projeto \"{name}\" desarquivado."
+    }
+  },
+  "board": {
+    "back": "Voltar para projetos",
+    "loading": "Carregando quadro...",
+    "loadError": "Não foi possível carregar o projeto.",
+    "notFound": "Projeto não encontrado.",
+    "archivedNotice": "Projeto arquivado: o quadro está disponível apenas para leitura.",
+    "newTask": "Nova tarefa",
+    "newColumn": "Nova coluna",
+    "tabs": {
+      "label": "Seções do projeto",
+      "board": "Quadro",
+      "team": "Equipe",
+      "assistant": "Assistente IA"
+    },
+    "boardLabel": "Quadro Kanban",
+    "columnNav": "Ir para a coluna",
+    "unsavedFields": {
+      "assignee": "responsável",
+      "dueDate": "prazo",
+      "complexity": "complexidade",
+      "requirements": "requisitos",
+      "technologies": "tecnologias",
+      "dependencies": "dependências"
+    },
+    "columnCount": "{count} tarefa(s)",
+    "editColumn": "Editar coluna {name}",
+    "addTask": "Adicionar tarefa",
+    "inColumn": "em {name}",
+    "emptyColumn": "Nenhuma tarefa.",
+    "emptyColumnDrop": "Nenhuma tarefa. Arraste uma tarefa para cá.",
+    "emptyBoard": "Nenhuma tarefa ainda. Crie a primeira tarefa para começar a acompanhar o trabalho.",
+    "emptyBoardReadOnly": "Este projeto ainda não tem tarefas.",
+    "mobileHint": "Deslize para o lado para ver as outras colunas. Use \"Mover para\" em cada cartão para mudar o status.",
+    "filters": {
+      "search": "Buscar por título ou tecnologia",
+      "assignee": "Filtrar por responsável",
+      "allAssignees": "Todos os responsáveis",
+      "unassigned": "Sem responsável",
+      "me": "{name} (você)",
+      "noResults": "Nenhuma tarefa corresponde aos filtros."
+    },
+    "card": {
+      "assignee": "Responsável",
+      "unassigned": "Sem responsável",
+      "blocked": "Aguardando {count} dependência(s)",
+      "moveTo": "Mover para",
+      "moveLabel": "Mover \"{title}\" para",
+      "moving": "Movendo tarefa",
+      "suggest": "Sugerir",
+      "suggestLabel": "Sugerir responsável para \"{title}\""
+    },
+    "columnForm": {
+      "createTitle": "Nova coluna",
+      "editTitle": "Editar coluna",
+      "description": "A coluna entra no fim do quadro. Tarefas movidas para ela mantêm o status que já tinham.",
+      "name": "Nome",
+      "namePlaceholder": "Ex.: Em revisão",
+      "nameRequired": "Informe o nome da coluna.",
+      "nameTooLong": "O nome deve ter no máximo 50 caracteres.",
+      "nameInvalid": "Use ao menos uma letra ou número no nome.",
+      "nameDuplicate": "Já existe uma coluna com este nome.",
+      "create": "Criar coluna",
+      "save": "Salvar coluna",
+      "saving": "Salvando...",
+      "saveError": "Não foi possível salvar a coluna.",
+      "position": "Posição no quadro",
+      "positionBefore": "{n}ª posição (antes de \"{name}\")",
+      "positionLast": "{n}ª posição (última)",
+      "delete": "Excluir coluna",
+      "deleteLastHint": "O quadro precisa de ao menos uma coluna.",
+      "unavailable": "O servidor não oferece quadros para este projeto, então o quadro usa as colunas padrão (A fazer, Em andamento, Concluído e Cancelado). Criar, renomear, reordenar e excluir colunas depende das rotas de quadros do backend."
+    },
+    "columnDelete": {
+      "title": "Excluir a coluna \"{name}\"?",
+      "withTasks": "A coluna tem {count} tarefa(s). Escolha para qual coluna elas serão movidas antes da exclusão.",
+      "empty": "A coluna está vazia. Esta ação não pode ser desfeita.",
+      "moveTo": "Mover as tarefas para",
+      "confirm": "Excluir coluna",
+      "confirming": "Excluindo...",
+      "error": "Não foi possível excluir a coluna."
+    },
+    "deleteDialog": {
+      "title": "Excluir tarefa?",
+      "description": "A tarefa \"{title}\" será excluída com seus comentários e anexos. Esta ação não pode ser desfeita.",
+      "confirm": "Excluir",
+      "confirming": "Excluindo...",
+      "error": "Não foi possível excluir a tarefa."
+    },
+    "feedback": {
+      "created": "Tarefa \"{title}\" criada.",
+      "updated": "Tarefa \"{title}\" atualizada.",
+      "deleted": "Tarefa \"{title}\" excluída.",
+      "moved": "\"{title}\" movida para {column}.",
+      "moveError": "Não foi possível mover \"{title}\": {reason} A tarefa voltou para a coluna original.",
+      "moveErrorFallback": "erro inesperado.",
+      "columnCreated": "Coluna \"{name}\" criada.",
+      "columnUpdated": "Coluna \"{name}\" atualizada.",
+      "columnDeleted": "Coluna \"{name}\" excluída.",
+      "columnDeletedMoved": "Coluna \"{name}\" excluída. Suas tarefas foram movidas para \"{target}\".",
+      "taskNotFound": "A tarefa citada não pertence a este projeto ou foi excluída.",
+      "dependenciesRegistered": "Dependências de \"{title}\" registradas.",
+      "assigned": "\"{title}\" atribuída a {name}.",
+      "notSaved": "\"{title}\" foi salva, mas o servidor não gravou: {fields}. Esses dados dependem de suporte do backend.",
+      "assignNotSaved": "O servidor não gravou o responsável de \"{title}\" (a tarefa continua sem {name} como responsável). Esse recurso depende de suporte do backend.",
+      "dependenciesNotSaved": "O servidor não gravou as dependências de \"{title}\". Esse recurso depende de suporte do backend.",
+      "recommendationRejected": "Recomendação para \"{title}\" recusada. Nenhum responsável foi atribuído."
+    }
+  },
+  "tasks": {
+    "badges": {
+      "priority": "Prioridade {value}",
+      "complexity": "Complexidade {value}",
+      "dueDate": "Prazo {date}",
+      "overdue": "Atrasada · {date}",
+      "technologies": "Tecnologias"
+    },
+    "form": {
+      "createTitle": "Nova tarefa",
+      "editTitle": "Editar tarefa",
+      "title": "Título",
+      "titlePlaceholder": "Ex.: Implementar tela de login",
+      "content": "Descrição",
+      "contentPlaceholder": "O que precisa ser feito e por quê",
+      "requirements": "Requisitos",
+      "requirementsPlaceholder": "Critérios de aceite, regras e restrições",
+      "technologies": "Tecnologias",
+      "technologiesPlaceholder": "Ex.: React, Spring Boot",
+      "status": "Status",
+      "assignee": "Responsável",
+      "noAssignee": "Sem responsável",
+      "priority": "Prioridade",
+      "complexity": "Complexidade",
+      "noComplexity": "Não definida",
+      "dueDate": "Prazo",
+      "dependencies": "Dependências",
+      "dependenciesHint": "Tarefas que precisam ser concluídas antes desta.",
+      "dependenciesSearch": "Buscar tarefa",
+      "dependenciesSelected": "{count} selecionada(s)",
+      "dependenciesEmpty": "Nenhuma outra tarefa disponível.",
+      "create": "Criar tarefa",
+      "save": "Salvar alterações",
+      "saving": "Salvando...",
+      "saveError": "Não foi possível salvar a tarefa.",
+      "titleRequired": "Informe o título da tarefa.",
+      "titleTooLong": "O título deve ter no máximo 255 caracteres.",
+      "textTooLong": "O texto deve ter no máximo 5000 caracteres.",
+      "requirementsTooLong": "Os requisitos devem ter no máximo 10000 caracteres.",
+      "technologiesTooMany": "Adicione no máximo 30 tecnologias.",
+      "statusRequired": "Selecione o status.",
+      "priorityRequired": "Selecione a prioridade.",
+      "dueDateInvalid": "Informe uma data válida."
+    },
+    "details": {
+      "status": "Status",
+      "moving": "Movendo tarefa",
+      "edit": "Editar",
+      "delete": "Excluir",
+      "assignee": "Responsável",
+      "unassigned": "Sem responsável",
+      "dueDate": "Prazo",
+      "noDueDate": "Sem prazo",
+      "priority": "Prioridade",
+      "complexity": "Complexidade",
+      "noComplexity": "Não definida",
+      "createdAt": "Criada em {date}",
+      "updatedAt": "atualizada em {date}",
+      "description": "Descrição",
+      "noDescription": "Sem descrição.",
+      "requirements": "Requisitos",
+      "noRequirements": "Nenhum requisito informado.",
+      "technologies": "Tecnologias",
+      "noTechnologies": "Nenhuma tecnologia informada.",
+      "dependencies": "Dependências",
+      "noDependencies": "Esta tarefa não tem dependências.",
+      "dependsOn": "Depende de",
+      "blocks": "Bloqueia",
+      "manageDependencies": "Gerenciar dependências",
+      "activity": "Atividade da tarefa",
+      "unknownAuthor": "Usuário",
+      "tabs": {
+        "comments": "Comentários",
+        "attachments": "Anexos",
+        "history": "Histórico"
+      },
+      "comments": {
+        "label": "Novo comentário",
+        "placeholder": "Escreva um comentário...",
+        "send": "Comentar",
+        "sending": "Enviando...",
+        "loading": "Carregando comentários...",
+        "loadError": "Não foi possível carregar os comentários.",
+        "sendError": "Não foi possível enviar o comentário.",
+        "empty": "Nenhum comentário ainda.",
+        "unavailable": "Comentários não estão disponíveis no servidor.",
+        "required": "Escreva o comentário antes de enviar.",
+        "tooLong": "O comentário deve ter no máximo {max} caracteres."
+      },
+      "attachments": {
+        "choose": "Escolher arquivo",
+        "noFile": "Nenhum arquivo selecionado.",
+        "upload": "Enviar",
+        "uploading": "Enviando...",
+        "hint": "Até {max}. Documentos, planilhas, imagens, texto ou .zip.",
+        "invalidType": "Tipo de arquivo não permitido. Use: {types}.",
+        "tooLarge": "O arquivo excede o limite de {max}.",
+        "emptyFile": "O arquivo está vazio.",
+        "loading": "Carregando anexos...",
+        "loadError": "Não foi possível carregar os anexos.",
+        "uploadError": "Não foi possível enviar o anexo.",
+        "downloadError": "Não foi possível baixar o anexo.",
+        "download": "Baixar {name}",
+        "delete": "Excluir {name}",
+        "confirmDelete": "Excluir o anexo \"{name}\"? Esta ação não pode ser desfeita.",
+        "deleteError": "Não foi possível excluir o anexo.",
+        "empty": "Nenhum anexo.",
+        "unavailable": "Anexos não estão disponíveis no servidor."
+      },
+      "history": {
+        "loading": "Carregando histórico...",
+        "loadError": "Não foi possível carregar o histórico.",
+        "empty": "Nenhuma alteração registrada.",
+        "unavailable": "O histórico de alterações não está disponível para esta tarefa.",
+        "created": "criou a tarefa em \"{status}\"",
+        "status": "moveu para \"{status}\"",
+        "column": "moveu de coluna (status \"{status}\")",
+        "assigned": "definiu {name} como responsável",
+        "unassigned": "removeu o responsável",
+        "updated": "editou a tarefa",
+        "other": "registrou: {action}"
+      },
+      "suggestAssignee": "Sugerir responsável"
+    }
+  },
+  "skills": {
+    "title": "Integrantes da equipe",
+    "search": "Buscar por nome, tecnologia ou atividade",
+    "noResults": "Nenhum integrante corresponde à busca.",
+    "emptyTeam": "Equipe sem integrantes",
+    "emptyTeamDescription": "Adicione integrantes ao projeto na lista de projetos.",
+    "unavailable": "O cadastro de competências não está disponível no servidor. Os integrantes são exibidos sem competências.",
+    "you": "você",
+    "creator": "Criador",
+    "skills": "Competências",
+    "skillsOf": "Competências de {name}",
+    "technologies": "Tecnologias",
+    "loading": "Carregando competências...",
+    "loadError": "Não foi possível carregar as competências.",
+    "private": "As competências ficam visíveis apenas para o próprio integrante e para administradores.",
+    "noSkills": "Nenhuma competência cadastrada.",
+    "add": "Adicionar competência",
+    "edit": "Editar competência {name}",
+    "remove": "Remover competência {name}",
+    "form": {
+      "createTitle": "Nova competência",
+      "editTitle": "Editar competência",
+      "technologies": "Tecnologias",
+      "technologiesPlaceholder": "Ex.: React, TypeScript",
+      "activityType": "Tipo de atividade",
+      "level": "Nível de experiência",
+      "select": "Selecione...",
+      "create": "Adicionar",
+      "save": "Salvar alterações",
+      "saving": "Salvando...",
+      "saveError": "Não foi possível salvar a competência.",
+      "technologiesRequired": "Adicione ao menos uma tecnologia.",
+      "technologiesTooMany": "Adicione no máximo 50 tecnologias.",
+      "activityRequired": "Selecione o tipo de atividade.",
+      "levelRequired": "Selecione o nível de experiência."
+    },
+    "deleteDialog": {
+      "title": "Remover competência?",
+      "description": "A competência \"{name}\" será removida do seu perfil.",
+      "confirm": "Remover",
+      "confirming": "Removendo...",
+      "error": "Não foi possível remover a competência."
+    },
+    "feedback": {
+      "created": "Competência adicionada.",
+      "updated": "Competência atualizada.",
+      "deleted": "Competência removida."
+    }
+  },
+  "ai": {
+    "shared": {
+      "fallbackNotice": "Resposta alternativa: a síntese automática não está disponível, então os dados vêm direto das fontes. Confira antes de decidir.",
+      "pageSource": "{title} · p. {page}",
+      "badge": "IA",
+      "sources": "Fontes citadas",
+      "noSources": "Nenhuma fonte citada.",
+      "taskSource": "Tarefa #{id} · {title}",
+      "score": "Adequação de {score}%",
+      "bottleneck": {
+        "stalled": "Tarefa parada",
+        "overloaded": "Integrante sobrecarregado",
+        "blocking": "Dependência bloqueante",
+        "other": "Possível gargalo",
+        "high": "alta severidade",
+        "involved": "Tarefas e pessoas envolvidas"
+      }
+    },
+    "recommendation": {
+      "title": "Recomendação de responsável",
+      "loading": "Analisando competências, histórico e carga da equipe...",
+      "loadError": "Não foi possível obter a recomendação.",
+      "unavailable": "A recomendação por IA está indisponível no momento. Você pode atribuir o responsável manualmente.",
+      "empty": "A IA não encontrou integrantes recomendados para esta tarefa. Você pode atribuir manualmente.",
+      "ranking": "Recomendados para esta tarefa",
+      "fallback": "Síntese do modelo indisponível: o ranking usa a pontuação calculada pelo servidor (competências, conclusões, desempenho e carga no projeto).",
+      "load": "Carga atual: {count} tarefa(s)",
+      "skills": "Competências",
+      "viewSources": "Ver fontes ({count})",
+      "adjust": "Ajustar: escolher outro integrante",
+      "manualLabel": "Atribuir a outro integrante",
+      "selectMember": "Selecione um integrante...",
+      "assign": "Atribuir",
+      "assignTo": "Atribuir a {name}",
+      "reject": "Recusar",
+      "rejectReason": "Motivo da recusa (opcional)",
+      "rejectPlaceholder": "Ajuda a melhorar as próximas recomendações",
+      "confirmReject": "Confirmar recusa",
+      "assignError": "Não foi possível atribuir o responsável.",
+      "rejectError": "Não foi possível registrar a recusa.",
+      "decisionNotRecorded": "O responsável foi atribuído, mas a decisão sobre a recomendação não foi registrada."
+    },
+    "assistant": {
+      "historyLocal": "A conversa fica salva só nesta aba do navegador.",
+      "title": "Assistente do projeto",
+      "conversation": "Conversa com o assistente",
+      "historyLoading": "Carregando conversa...",
+      "historySaved": "A conversa fica salva neste projeto.",
+      "historyUnsupported": "O histórico não é salvo: a conversa vale só para esta sessão.",
+      "historyError": "Não foi possível carregar conversas anteriores.",
+      "emptyTitle": "Pergunte sobre o projeto",
+      "emptyDescription": "Ex.: \"Quem está sobrecarregado nesta sprint?\" ou \"Quais tarefas estão atrasadas?\"",
+      "label": "Pergunta para o assistente",
+      "placeholder": "Pergunte sobre projetos, tarefas ou documentos",
+      "send": "Enviar",
+      "sending": "Aguardando...",
+      "thinking": "Consultando os dados do projeto...",
+      "you": "Você",
+      "assistant": "Assistente",
+      "required": "Escreva uma pergunta.",
+      "tooLong": "A pergunta deve ter no máximo 4000 caracteres.",
+      "unavailable": "O assistente está indisponível no momento. O restante do sistema continua funcionando normalmente.",
+      "error": "Não foi possível obter a resposta.",
+      "disclaimer": "Respostas geradas por IA a partir dos dados aos quais você tem acesso. Confira as fontes.",
+      "samplesTitle": "Experimente perguntar",
+      "samples": [
+        "Quais tarefas estão em atraso e quem é o responsável?",
+        "Quais tarefas dependem de outras para começar?",
+        "Quais tarefas ainda não têm responsável?",
+        "O que foi comentado nas tarefas do projeto?",
+        "Resuma o andamento do projeto."
+      ]
+    },
+    "summary": {
+      "period": "Filtrar o resumo pelo prazo das tarefas",
+      "periodStart": "Prazo a partir de",
+      "periodEnd": "Prazo até",
+      "periodApply": "Aplicar período",
+      "periodHint": "Opcional: informe as duas datas, ou deixe ambas em branco para resumir o projeto inteiro.",
+      "periodBoth": "Informe as duas datas do período, ou deixe ambas em branco.",
+      "periodInvalid": "A data inicial deve ser anterior à final.",
+      "title": "Resumo do andamento",
+      "scope": "Período do resumo",
+      "scopeProject": "Projeto inteiro",
+      "scopeSprint": "Sprint atual",
+      "refresh": "Atualizar",
+      "loading": "Gerando resumo...",
+      "error": "Não foi possível gerar o resumo.",
+      "unavailable": "O resumo por IA está indisponível no momento.",
+      "generatedAt": "Gerado em {date}",
+      "bottlenecksTitle": "Alertas de gargalo",
+      "bottlenecksLoading": "Analisando distribuição das tarefas...",
+      "bottlenecksError": "Falha ao consultar gargalos.",
+      "bottlenecksUnavailable": "A análise de gargalos está indisponível no momento. Não é possível afirmar que não há gargalos.",
+      "noBottlenecks": "Nenhum gargalo identificado: sem tarefas paradas ou integrantes sobrecarregados."
+    },
+    "description": {
+      "saveFirst": "A geração de descrição com IA fica disponível depois que a tarefa é salva.",
+      "instruction": "Instrução para a IA (opcional)",
+      "instructionPlaceholder": "Instrução opcional, ex.: \"inclua critérios de aceite\"",
+      "generate": "Gerar descrição",
+      "refine": "Refinar descrição",
+      "generating": "Gerando...",
+      "titleRequired": "Informe o título para gerar uma descrição.",
+      "unavailable": "A geração por IA está indisponível. Você pode escrever a descrição manualmente.",
+      "error": "Não foi possível gerar a descrição.",
+      "reviewTitle": "Sugestão de descrição",
+      "suggestion": "Sugestão",
+      "reviewHint": "Revise antes de aplicar. Nada é salvo até você salvar a tarefa.",
+      "editLabel": "Editar sugestão",
+      "accept": "Aceitar",
+      "edit": "Editar",
+      "discard": "Descartar"
+    },
+    "dependencies": {
+      "answer": "Ver a análise completa da IA",
+      "suggest": "Sugerir dependências com IA",
+      "badge": "Sugestões",
+      "hint": "Tarefas citadas pela IA, ainda não confirmadas. Selecione as que são de fato pré-requisitos.",
+      "loading": "Analisando tarefas do projeto...",
+      "empty": "A IA não citou outras tarefas como possíveis dependências.",
+      "unavailable": "A sugestão de dependências está indisponível no momento.",
+      "error": "Não foi possível sugerir dependências.",
+      "listLabel": "Dependências sugeridas",
+      "confidence": "confiança {value}%",
+      "register": "Registrar selecionadas ({count})",
+      "registerError": "Não foi possível registrar as dependências.",
+      "discard": "Descartar sugestões"
+    },
+    "status": {
+      "title": "Estado da IA",
+      "ready": "IA configurada",
+      "notReady": "IA com pendências",
+      "indexed": "{tasks} tarefa(s) e {docs} documento(s) indexados",
+      "models": "Modelos: {chat} / {embedding}",
+      "test": "Testar conexão",
+      "testing": "Testando...",
+      "reindex": "Reindexar conhecimento",
+      "reindexing": "Reindexando...",
+      "reindexDone": "Índice atualizado: {indexed} item(ns) indexado(s), {removed} removido(s), {unchanged} sem mudança.",
+      "reindexFailed": "Não foi possível reindexar agora.",
+      "loadFailed": "Não foi possível consultar o estado da IA.",
+      "lastError": "Último erro do provedor: {error}",
+      "noVector": "Busca vetorial indisponível: usando palavras-chave."
+    }
+  },
+  "admin": {
+    "page": {
+      "eyebrow": "Administração da IA",
+      "title": "Base de conhecimento",
+      "description": "Documentos por projeto, regras de domínio e vocabulário que orientam as respostas e recomendações da IA."
+    },
+    "tabs": {
+      "label": "Seções da base de conhecimento",
+      "documents": "Documentos",
+      "domain": "Regras e vocabulário"
+    },
+    "documents": {
+      "uploadTitle": "Enviar documento",
+      "uploadDescription": "O documento é dividido em trechos e indexado na hora para consulta pela IA neste projeto.",
+      "file": "Arquivo",
+      "hint": "PDF com texto extraível, Markdown ou texto UTF-8, até {max}.",
+      "fileRequired": "Selecione um arquivo.",
+      "invalidType": "Formato não suportado. Envie PDF (.pdf), Markdown (.md) ou texto (.txt).",
+      "emptyFile": "O arquivo está vazio.",
+      "tooLarge": "O arquivo excede o limite de {max}.",
+      "upload": "Enviar documento",
+      "uploading": "Indexando...",
+      "uploaded": "\"{name}\" indexado em {count} trecho(s).",
+      "uploadError": "Não foi possível enviar o documento.",
+      "listTitle": "Documentos indexados",
+      "loading": "Carregando documentos...",
+      "loadError": "Não foi possível carregar os documentos.",
+      "emptyTitle": "Nenhum documento enviado",
+      "emptyDescription": "Envie guias, especificações e manuais para a IA usar como fonte.",
+      "unavailableTitle": "Base de conhecimento indisponível",
+      "unavailable": "O servidor não oferece documentos para este projeto.",
+      "chunks": "{count} trecho(s)",
+      "delete": "Remover {name}",
+      "deleted": "\"{name}\" removido da base de conhecimento.",
+      "deleteDialog": {
+        "title": "Remover documento?",
+        "description": "\"{name}\" deixará de ser usado pela IA como fonte.",
+        "confirm": "Remover",
+        "confirming": "Removendo...",
+        "error": "Não foi possível remover o documento."
+      },
+      "project": "Projeto",
+      "projectHint": "Os documentos alimentam a IA apenas no projeto escolhido. Aparecem os projetos ativos dos quais você participa.",
+      "projectsLoading": "Carregando projetos...",
+      "projectsError": "Não foi possível carregar os projetos.",
+      "noProjectsTitle": "Nenhum projeto ativo",
+      "noProjects": "Para indexar documentos, o administrador precisa integrar a equipe de um projeto ativo.",
+      "viewChunks": "Ver trechos indexados",
+      "chunksLoading": "Carregando trechos...",
+      "chunksError": "Não foi possível carregar os trechos.",
+      "chunkPage": "{ref} · p. {page}"
+    },
+    "domain": {
+      "description": "Estes textos são enviados à IA como contexto em todas as consultas, recomendações e sugestões.",
+      "rules": "Regras de domínio",
+      "rulesHint": "Obrigatório. Políticas e restrições da área.",
+      "rulesPlaceholder": "Ex.: Tarefas de segurança só devem ser atribuídas a integrantes de nível 4 ou 5.",
+      "vocabulary": "Vocabulário",
+      "vocabularyHint": "Opcional. Termos da área e seus significados.",
+      "vocabularyPlaceholder": "Ex.: Sprint: ciclo de duas semanas. PR: pull request.",
+      "rulesRequired": "Escreva ao menos uma regra de domínio.",
+      "tooLong": "O texto deve ter no máximo 4000 caracteres.",
+      "loading": "Carregando configuração...",
+      "loadError": "Não foi possível carregar as regras de domínio.",
+      "save": "Salvar configuração",
+      "saving": "Salvando...",
+      "saved": "Regras e vocabulário salvos.",
+      "saveError": "Não foi possível salvar a configuração."
+    }
+  }
+}
