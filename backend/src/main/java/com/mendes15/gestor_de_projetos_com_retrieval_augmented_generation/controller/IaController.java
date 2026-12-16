@@ -55,7 +55,9 @@ public class IaController {
 
     @PostMapping("/projetos/{projetoId}/busca")
     @Operation(summary = "Buscar fontes", description = "Retorna as fontes recuperadas (busca híbrida vetorial + palavras-chave) sem gerar resposta.")
-    public List<Fonte> search(@PathVariable Long projetoId, @Valid @RequestBody Consulta request) {
+    public List<Fonte> search(@PathVariable Long projetoId, @io.swagger.v3.oas.annotations.parameters.RequestBody(content = @Content(
+            mediaType = "application/json", examples = @ExampleObject(value = "{\"pergunta\":\"Qual é a janela de implantação?\"}")))
+            @Valid @RequestBody Consulta request) {
         return rag.search(projetoId, request.pergunta());
     }
 

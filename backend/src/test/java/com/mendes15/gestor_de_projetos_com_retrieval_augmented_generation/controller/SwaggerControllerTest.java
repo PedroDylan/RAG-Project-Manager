@@ -41,7 +41,7 @@ class SwaggerControllerTest extends BaseIntegrationTest {
                 }
             }
         }
-        assertEquals(57, operations);
+        assertEquals(61, operations);
         assertEquals("bearer", spec.at("/components/securitySchemes/bearerAuth/scheme").asText());
     }
 
